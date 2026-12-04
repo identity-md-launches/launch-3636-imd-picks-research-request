@@ -18,3 +18,11 @@ Every fact carries a source URL and a UTC retrieval or publication time.
 - There are no lineups or xG data.
 - The weather is a forecast.
 - The research was done by one agent (Claude Opus 5.5) and has not been independently reviewed.
+
+## Stage 2 markets specialist
+
+**Question:** Which ordinary football markets are publicly observable for the same 14 fixtures, what settlement constraints matter, and which price/movement fields were actually observed?
+
+**Deliverable:** `reports/specialist-markets.md`.
+
+**Limits:** This is a timestamped public-market observation, not a recommendation. It contains no forecast probability, EV, confidence, or pick. Availability to a particular person, opening prices, and price movement are not assumed without evidence; scorer markets are excluded from the usable set because participant status and complete comparable quotes were not verified.
