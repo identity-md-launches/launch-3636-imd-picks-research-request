@@ -26,3 +26,11 @@ Every fact carries a source URL and a UTC retrieval or publication time.
 **Deliverable:** `reports/specialist-markets.md`.
 
 **Limits:** This is a timestamped public-market observation, not a recommendation. It contains no forecast probability, EV, confidence, or pick. Availability to a particular person, opening prices, and price movement are not assumed without evidence; scorer markets are excluded from the usable set because participant status and complete comparable quotes were not verified.
+
+## Stage 3 final reviewer
+
+**Question:** For the same 14 fixtures, what is the primary forecast, probability and BET/NO BET verdict per event?
+
+**Deliverables:** `artifacts/report.md` and `artifacts/report.json` (submitted as artifacts, not committed). `reports/model.py` is the probability model used; its ESPN input data is not committed.
+
+**Limits:** One reviewer (Claude Sonnet 5.5). The model is not backtested and ignores injuries, lineups, cup/European matches and xG. Prices are DraftKings lines as published by ESPN on 2026-12-04; operator rules and availability are not verified. Stage 2 aggregator prices could not be re-verified. All 14 events are NO BET.
